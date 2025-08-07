@@ -1,0 +1,14 @@
+﻿@model WebApplication2.Models.Registration
+
+<h2>Login</h2>
+
+<form asp-action="Login" method="post">
+    <input asp-for="Email" placeholder="Email" required /><br /><br />
+    <input asp-for="Password" placeholder="Password" type="password" required /><br /><br />
+    <button type="submit">Login</button>
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <p>@ViewBag.Message</p>
+}
